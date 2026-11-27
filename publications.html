@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="EduMind AI Research - AI and education research project"><title>Research & Publications | EduMind AI Research</title><link rel="stylesheet" href="style.css"></head><body>
+
+<header class="site-header">
+ <div class="container nav-wrap">
+  <a class="brand" href="index.html">EduMind <span>AI Research</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  <nav class="nav-links" id="navLinks">
+   <a href="index.html">Home</a><a href="about.html">About</a><a href="research.html">Research Areas</a><a href="projects.html">Projects</a><a href="publications.html">Publications</a><a href="contact.html">Contact</a>
+  </nav>
+ </div>
+</header>
+
+<main><section class="page-heading"><div class="container"><span class="eyebrow">Discover scholarly work</span><h1>Research & Publications</h1><p>Search publication metadata from Crossref. Results depend on records deposited by publishers and may not include a free full-text paper.</p></div></section>
+<section class="content-section"><div class="container"><div class="card"><h3>Search research papers</h3><p class="muted">Try topics such as Artificial Intelligence in Education, Machine Learning or Learning Analytics.</p>
+<form id="researchForm" class="toolbar"><input class="field" id="researchQuery" placeholder="Enter a research topic or keyword" required><button class="btn" id="searchButton" type="submit">Search papers</button></form>
+<div class="toolbar"><select class="field" id="sortOrder" style="max-width:230px"><option value="relevance">Sort: Relevance</option><option value="published">Sort: Newest first</option></select><select class="field" id="resultCount" style="max-width:180px"><option value="8">8 results</option><option value="12">12 results</option><option value="20">20 results</option></select></div>
+<p id="researchStatus" class="status" aria-live="polite">Enter a topic to begin searching.</p><div id="researchResults"></div>
+</div><p class="muted" style="font-size:.88rem;margin-top:18px">Data source: <a class="paper-link" href="https://www.crossref.org/" target="_blank" rel="noopener">Crossref</a>. EduMind displays metadata and links; it does not host or claim ownership of papers.</p></div></section></main>
+<script src="js/publications.js"></script>
+
+<footer class="footer"><div class="container footer-inner">
+ <div><strong>EduMind AI Research</strong><p>Exploring how AI can support better learning.</p></div>
+ <div><p><a href="research.html">Research Areas</a> · <a href="publications.html">Publications</a> · <a href="contact.html">Contact</a></p><p>Student project · Educational demonstration</p></div>
+</div></footer><script src="js/app.js"></script>
+</body></html>

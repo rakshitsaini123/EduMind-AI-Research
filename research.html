@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="EduMind AI Research - AI and education research project"><title>Research Areas | EduMind AI Research</title><link rel="stylesheet" href="style.css"></head><body>
+
+<header class="site-header">
+ <div class="container nav-wrap">
+  <a class="brand" href="index.html">EduMind <span>AI Research</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  <nav class="nav-links" id="navLinks">
+   <a href="index.html">Home</a><a href="about.html">About</a><a href="research.html">Research Areas</a><a href="projects.html">Projects</a><a href="publications.html">Publications</a><a href="contact.html">Contact</a>
+  </nav>
+ </div>
+</header>
+
+<main><section class="page-heading"><div class="container"><span class="eyebrow">Explore the field</span><h1>Research Areas</h1><p>Browse selected themes at the intersection of artificial intelligence, computing and education.</p></div></section>
+<section class="content-section"><div class="container"><div class="toolbar"><input class="field" id="areaSearch" placeholder="Search research areas..."><select class="field" id="areaFilter" style="max-width:220px"><option value="all">All categories</option><option value="learning">Learning</option><option value="analytics">Analytics</option><option value="technology">Technology</option></select></div>
+<div class="grid" id="areaGrid">
+<article class="card area-card" data-category="learning"><div class="card-icon">🎓</div><span class="tag">Learning</span><h3>AI in Education</h3><p>How AI-powered tools can assist learning, teaching and academic support.</p><button class="btn secondary small detail-btn" data-detail="AI in education examines intelligent tutoring, automated feedback and learning support. It also considers fairness, privacy and the role of teachers.">Read more</button></article>
+<article class="card area-card" data-category="technology"><div class="card-icon">🤖</div><span class="tag">Technology</span><h3>Machine Learning</h3><p>Methods that allow computer systems to identify patterns from data.</p><button class="btn secondary small detail-btn" data-detail="Machine learning includes supervised, unsupervised and reinforcement learning. In education it may be used to study patterns, but results need careful evaluation.">Read more</button></article>
+<article class="card area-card" data-category="learning"><div class="card-icon">🧭</div><span class="tag">Learning</span><h3>Personalized Learning</h3><p>Adapting learning activities to a student's needs and progress.</p><button class="btn secondary small detail-btn" data-detail="Personalized learning systems may recommend practice material based on learning goals and previous responses. Recommendations should support, not replace, a teacher's guidance.">Read more</button></article>
+<article class="card area-card" data-category="analytics"><div class="card-icon">📈</div><span class="tag">Analytics</span><h3>Educational Data Analysis</h3><p>Using learning data to understand progress and identify patterns.</p><button class="btn secondary small detail-btn" data-detail="Educational data analysis can summarize attendance, assessment and engagement information. Data privacy, consent and interpretation are important.">Read more</button></article>
+<article class="card area-card" data-category="analytics"><div class="card-icon">📝</div><span class="tag">Analytics</span><h3>Smart Assessment</h3><p>Digital quizzes and feedback systems for learning assessment.</p><button class="btn secondary small detail-btn" data-detail="Smart assessment tools can provide quick feedback and help learners identify topics for revision. Question quality and accessibility matter.">Read more</button></article>
+<article class="card area-card" data-category="technology"><div class="card-icon">💬</div><span class="tag">Technology</span><h3>Natural Language Processing</h3><p>How computers process, analyze and generate human language.</p><button class="btn secondary small detail-btn" data-detail="Natural language processing supports text classification, search, translation and conversational interfaces. Its outputs can contain errors and should be checked.">Read more</button></article>
+</div><p class="status" id="areaStatus"></p></div></section></main>
+
+<footer class="footer"><div class="container footer-inner">
+ <div><strong>EduMind AI Research</strong><p>Exploring how AI can support better learning.</p></div>
+ <div><p><a href="research.html">Research Areas</a> · <a href="publications.html">Publications</a> · <a href="contact.html">Contact</a></p><p>Student project · Educational demonstration</p></div>
+</div></footer><script src="js/app.js"></script>
+</body></html>

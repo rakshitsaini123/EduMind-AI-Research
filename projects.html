@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="EduMind AI Research - AI and education research project"><title>Projects | EduMind AI Research</title><link rel="stylesheet" href="style.css"></head><body>
+
+<header class="site-header">
+ <div class="container nav-wrap">
+  <a class="brand" href="index.html">EduMind <span>AI Research</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  <nav class="nav-links" id="navLinks">
+   <a href="index.html">Home</a><a href="about.html">About</a><a href="research.html">Research Areas</a><a href="projects.html">Projects</a><a href="publications.html">Publications</a><a href="contact.html">Contact</a>
+  </nav>
+ </div>
+</header>
+
+<main><section class="page-heading"><div class="container"><span class="eyebrow">Interactive demonstrations</span><h1>Student Projects</h1><p>Try simple learning tools built with JavaScript. Your study tasks and scores are saved only in this browser.</p></div></section>
+<section class="content-section"><div class="container">
+<div class="tool-panel"><span class="tag">01 · Study Planner</span><h3>Plan your study tasks</h3><div class="toolbar"><input class="field" id="taskInput" placeholder="e.g. Revise Data Structures"><select class="field" id="taskSubject" style="max-width:200px"><option>Computer Science</option><option>Mathematics</option><option>Physics</option><option>Other</option></select><button class="btn" id="addTask">Add task</button></div><div id="taskList"></div><p class="status" id="taskStatus"></p></div>
+<div class="tool-panel"><span class="tag">02 · Quiz System</span><h3>Test your basics</h3><div class="toolbar"><select class="field" id="quizSubject" style="max-width:240px"><option value="programming">Programming</option><option value="ai">Artificial Intelligence</option><option value="web">Web Development</option></select><button class="btn" id="startQuiz">Start quiz</button></div><div id="quizArea"><p class="muted">Choose a subject and press Start quiz.</p></div></div>
+<div class="tool-panel"><span class="tag">03 · Performance Analysis</span><h3>Record quiz scores</h3><div class="toolbar"><input class="field" type="number" id="scoreInput" min="0" max="100" placeholder="Enter score (0–100)"><button class="btn" id="addScore">Add score</button></div><div id="scoreAnalysis"><p class="muted">No scores added yet.</p></div></div>
+<div class="tool-panel"><span class="tag">04 · Learning Assistant</span><h3>Quick topic guide</h3><div class="toolbar"><select class="field" id="guideSubject"><option value="programming">Programming</option><option value="ai">Artificial Intelligence</option><option value="web">Web Development</option></select><select class="field" id="guideTopic"><option value="loops">Loops</option><option value="functions">Functions</option><option value="ml">Machine Learning</option><option value="html">HTML</option><option value="css">CSS</option></select><button class="btn" id="showGuide">Show guide</button></div><div id="guideResult" class="empty-state">Select a topic to see a short explanation.</div></div>
+<div class="notice">These are beginner-level educational demonstrations, not an AI chatbot or a substitute for course material. Browser storage is local to this device.</div>
+</div></section></main>
+<script src="js/projects.js"></script>
+
+<footer class="footer"><div class="container footer-inner">
+ <div><strong>EduMind AI Research</strong><p>Exploring how AI can support better learning.</p></div>
+ <div><p><a href="research.html">Research Areas</a> · <a href="publications.html">Publications</a> · <a href="contact.html">Contact</a></p><p>Student project · Educational demonstration</p></div>
+</div></footer><script src="js/app.js"></script>
+</body></html>
